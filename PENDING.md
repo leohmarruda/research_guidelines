@@ -16,6 +16,10 @@ A `high` entry (a rule that would produce wrong research results or unsafe actio
 
 ## Resolved
 
+Addressed in the approved revision of 2026-12-22:
+
+- Model edit register: new `operations/model_edit_register_v1_0.md`; compute policy v1_4 §2 requires recording the drafter and treats an unknown drafter as not cross-family reviewed; root `CLAUDE.md` section added. Area file-organization documents were not bumped; the root section applies to all projects instead. `systematic_review/` excluded.
+
 Addressed in the approved guideline revision of 2026-12-18:
 
 - Human-rater benchmarking: algorithmic strategy and prompt v1_2 now point to construct validity, rater procedures and the psychology strategy when people rate outputs. The evidence still comes from one project; no new area was created.

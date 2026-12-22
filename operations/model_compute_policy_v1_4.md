@@ -1,6 +1,6 @@
 # Models, agents and computation
 
-Version 1.3 · 18 December 2026 (v1.3: corrects this laptop's measured GPU memory to 4 GB; v1.2: model family, handoff batching, queue preconditions and other GPUs). Applies to every project. It decides who does the work and where it runs; the area guidelines decide what counts as evidence. Approved project budgets and protocols prevail. Thresholds are starting defaults, not measured optima.
+Version 1.4 · 22 December 2026 (v1.4: model edit register and drafter provenance in §2; v1.3: corrects this laptop's measured GPU memory to 4 GB; v1.2: model family, handoff batching, queue preconditions and other GPUs). Applies to every project. It decides who does the work and where it runs; the area guidelines decide what counts as evidence. Approved project budgets and protocols prevail. Thresholds are starting defaults, not measured optima.
 
 ## 1. Use the cheapest tier that can do the task reliably
 
@@ -27,6 +27,7 @@ Version 1.3 · 18 December 2026 (v1.3: corrects this laptop's measured GPU memor
 - Architecture, research judgment and final edits stay with the main agent.
 - Agreement between agents of the same family is not independent verification.
 - **Family is relative to the drafter.** A reviewer is *same-family* if it belongs to the model family that drafted or last substantively edited the work under review, and *cross-family* otherwise. While Claude drafts, a Claude review (Sonnet or Opus) is same-family and an OpenAI review is cross-family. Label rounds recorded earlier by the same rule, relative to whoever drafted that text; a round that was same-family by this rule does not count toward a two-family requirement.
+- **Record the drafter.** Record the originator and last substantive editor of each audited claim in the project's `MODEL_EDIT_REGISTER.md`, at the time of the edit, following [model_edit_register_v1_0.md](model_edit_register_v1_0.md). Where the register shows the drafter as unknown, review credit toward a two-family requirement is not counted for that claim until provenance is established; the author may decide otherwise, and the decision is recorded.
 
 ## 3. OpenAI models: manual activation
 

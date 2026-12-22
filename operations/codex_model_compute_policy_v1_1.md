@@ -1,6 +1,6 @@
 # Codex: models, agents and computation
 
-Version 1.1 · 18 December 2026. Applies to Codex sessions in `AI_research/`. This is the Codex addendum to [model_compute_policy_v1_3.md](model_compute_policy_v1_3.md): §§1–3 below replace that policy's Claude-specific model and handoff routing for Codex; its computation, queue, resource and approval rules still apply. Project-specific rules and approved protocols prevail. The area guidelines decide what counts as evidence. The model assignments below are starting defaults, not measured optima for these projects.
+Version 1.1 · 18 December 2026. Applies to Codex sessions in `AI_research/`. This is the Codex addendum to [model_compute_policy_v1_4.md](model_compute_policy_v1_4.md): §§1–3 below replace that policy's Claude-specific model and handoff routing for Codex; its computation, queue, resource and approval rules still apply. Project-specific rules and approved protocols prevail. The area guidelines decide what counts as evidence. The model assignments below are starting defaults, not measured optima for these projects.
 
 ## 1. Choose the least costly reliable method
 
@@ -28,7 +28,7 @@ Use at most three agents in parallel unless the author asks for more. Agents do 
 
 Codex agents do not start Claude, another subscription session, a paid API, or rented hardware on their own. When a Claude-family audit is needed, prepare one bounded handoff in the project, batch compatible questions, tell the author, and park only the dependent path. The author runs the other-family session and returns its report. Check that report as material under analysis. A project protocol may use named models as objects of study within an approved budget; that is its research pipeline, not an agent selecting a reviewer.
 
-Using this Codex session does not authorize API charges. Follow [model_compute_policy_v1_3.md](model_compute_policy_v1_3.md) §5 for paid resources, external GPUs and sensitive data.
+Using this Codex session does not authorize API charges. Follow [model_compute_policy_v1_4.md](model_compute_policy_v1_4.md) §5 for paid resources, external GPUs and sensitive data.
 
 ## 4. Long runs and the overnight queue
 
