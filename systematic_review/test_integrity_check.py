@@ -70,6 +70,13 @@ class Integrity(unittest.TestCase):
         })
         self.assertEqual(codes(d), ['DUPLICATE_POSSIBLE', 'DUPLICATE_POSSIBLE'])
 
+    def test_duplicate_doi_declared(self):
+        head = SRC_HEAD.replace('| label |', '| duplicate_of | label |').replace('|---|---|---|---|---|---|---|---|---|---|', '|---|---|---|---|---|---|---|---|---|---|---|')
+        d = build({'references/sources.md': head +
+                   '| S1 | | 10.1/a | | | identified | | | | | |\n'
+                   '| S2 | | 10.1/a | | | identified | | | S1 | | |\n'})
+        self.assertEqual(codes(d), [])
+
     def test_shared_sample_declared(self):
         d = build({'evidence/units.csv':
                    'unit_id,study_id,sample,shares_with\nU1,S1,cohort a,U2\nU2,S2,cohort a,\n'})

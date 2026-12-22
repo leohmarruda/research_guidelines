@@ -104,7 +104,9 @@ def check(root):
             add('STATUS_CONFLICT', where, f'{sid}: conflict_status is open')
         d = norm(r.get('doi'))
         if d:
-            dois.setdefault(d, set()).add(sid)
+            dois.setdefault(d, {})[sid] = {x.strip() for x in
+                                           (r.get('duplicate_of') or '').replace(',', ';').split(';')
+                                           if x.strip()}
         f = r.get('file', '')
         if not blank(f) and not (root / f).is_file():
             add('FILE_MISSING', where, f'{sid}: cited file {f} not found')
@@ -113,7 +115,9 @@ def check(root):
             add('STATUS_CONFLICT', 'sources.md',
                 f'{sid}/{claim or "-"}: states {sorted(s - {""})}')
     for d, ids in dois.items():
-        if len(ids) > 1:
+        # resolved when all but at most one id declare duplicate_of within the group
+        undeclared = [i for i, dup in ids.items() if not (dup & set(ids))]
+        if len(ids) > 1 and len(undeclared) > 1:
             add('DUPLICATE_POSSIBLE', 'sources.md',
                 f'DOI {d} under source_ids {sorted(ids)}')
 

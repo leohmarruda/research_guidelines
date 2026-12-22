@@ -41,7 +41,7 @@ In E, a question sheet, source ledger, notes and report may suffice. Do not crea
 | Extraction | `evidence/extraction.csv` | study_id, report_id, unit_id, field, original value, locator, denominator, derived value, verifier, quantitative (yes/no), coded (yes/no: directional variable) |
 | Risk of bias | `evidence/appraisal.csv` | study/outcome_id, instrument/version, domain, judgment, justification, locator, review |
 | Audit | `audit/batches.csv` | stage/unit, batch, configuration, N,n,x,K, alpha, s, M_U, rule, recovered findings, decision |
-| Source/claim | `references/sources.md` | source_id, version, access, locator, claim_id, support, limitations, doi, file (local path), verification_state, check_scope, verifier, check_date, label (status asserted by any document, for example audited or P1), conflict_status |
+| Source/claim | `references/sources.md` | source_id, version, access, locator, claim_id, support, limitations, doi, duplicate_of (source_id of the record it duplicates), file (local path), verification_state, check_scope, verifier, check_date, label (status asserted by any document, for example audited or P1), conflict_status |
 | Empirical units | `evidence/units.csv` | unit_id, study_id, report_id, sample, independence (I0–I3), shares_with (other unit_ids), note |
 | Codebook | `evidence/codebook.csv` | variable, direction, source (table or passage), coder, date |
 | Synthesis | `analysis/README.md` | data/versions, commands, environment, parameters and results |
@@ -72,7 +72,7 @@ At the start, check STATUS, ROADMAP, protocol and decisions. Update only changes
 | `LABEL_WITHOUT_RECORD` | a source row carries a `label` while its state is below *full text audited*, or its locator, verifier or check scope is empty |
 | `STATUS_CONFLICT` | two records give different verification states for the same source or claim |
 | `DENOMINATOR_MISSING` | an extraction row marked `quantitative` has no denominator or locator |
-| `DUPLICATE_POSSIBLE` | the same DOI under different source_ids, or two units with the same sample and no `shares_with` link |
+| `DUPLICATE_POSSIBLE` | the same DOI under different source_ids without `duplicate_of`, or two units with the same sample and no `shares_with` link |
 | `UNIT_UNLINKED` | an extraction row has no `unit_id` or one absent from `units.csv`, or a unit has no study |
 | `FILE_MISSING` | a file in `sources.md` or the manifest is absent from the project |
 | `HASH_STALE` | a manifest hash differs from the file's current hash and the `note` is empty |
