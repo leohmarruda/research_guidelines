@@ -1,6 +1,6 @@
 # Model edit register
 
-Version 1.0 · 22 December 2026. Applies to every project that has audited or shareable claims. It records who originated and who changed each claim, so that the same-family rule (compute policy §2) can be applied and AI-use statements can be supported. It records contribution, not correctness; audit logs and `STATUS.md` still decide status. Private. The file is `MODEL_EDIT_REGISTER.md` in the project root. Keep it short: an entry that takes more than a minute to write means the rule is being over-applied.
+Version 1.1 · 22 December 2026 (v1.1: covers literature-review projects). Applies to every project that has audited or shareable claims. It records who originated and who changed each claim, so that the same-family rule (compute policy §2) can be applied and AI-use statements can be supported. It records contribution, not correctness; audit logs and `STATUS.md` still decide status. Private. The file is `MODEL_EDIT_REGISTER.md` in the project root. Keep it short: an entry that takes more than a minute to write means the rule is being over-applied.
 
 ## 1. What to record
 
@@ -43,4 +43,4 @@ The register is evidence, not the statement. When a manuscript leaves private st
 
 ## 6. Scope
 
-`systematic_review/` is not covered: model involvement there is screening, extraction and audit decisions, and the audit module is the right home. Existing registers keep their entries; a project with a longer register (`math_Gaussian_geometry`) may keep its extra fields.
+In literature-review projects (`systematic_review/`) the unit is the task or batch, not the record: record an event where a model originates or changes extracted findings, appraisal judgments, syntheses or protocol decisions, naming the task record sheet or batch. Screening decisions stay in `records/decisions.csv`, and the audit module and the integrity checks still decide audit status. Existing registers keep their entries; a project with a longer register (`math_Gaussian_geometry`) may keep its extra fields.

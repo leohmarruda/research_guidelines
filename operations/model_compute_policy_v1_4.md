@@ -27,7 +27,7 @@ Version 1.4 · 22 December 2026 (v1.4: model edit register and drafter provenanc
 - Architecture, research judgment and final edits stay with the main agent.
 - Agreement between agents of the same family is not independent verification.
 - **Family is relative to the drafter.** A reviewer is *same-family* if it belongs to the model family that drafted or last substantively edited the work under review, and *cross-family* otherwise. While Claude drafts, a Claude review (Sonnet or Opus) is same-family and an OpenAI review is cross-family. Label rounds recorded earlier by the same rule, relative to whoever drafted that text; a round that was same-family by this rule does not count toward a two-family requirement.
-- **Record the drafter.** Record the originator and last substantive editor of each audited claim in the project's `MODEL_EDIT_REGISTER.md`, at the time of the edit, following [model_edit_register_v1_0.md](model_edit_register_v1_0.md). Where the register shows the drafter as unknown, review credit toward a two-family requirement is not counted for that claim until provenance is established; the author may decide otherwise, and the decision is recorded.
+- **Record the drafter.** Record the originator and last substantive editor of each audited claim in the project's `MODEL_EDIT_REGISTER.md`, at the time of the edit, following [model_edit_register_v1_1.md](model_edit_register_v1_1.md). Where the register shows the drafter as unknown, review credit toward a two-family requirement is not counted for that claim until provenance is established; the author may decide otherwise, and the decision is recorded.
 
 ## 3. OpenAI models: manual activation
 

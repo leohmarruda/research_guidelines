@@ -1,12 +1,12 @@
 # AI-assisted literature review strategy
 
-Version 2.1 · 16 December 2026 · Methodological proposal, not a validated guideline
+Version 2.2 · 22 December 2026 · Methodological proposal, not a validated guideline
 
-Version 2.1: English translation of v2.0.
+Version 2.2: per-claim verification state, coding direction (§4); empirical units, independence and reproduction labels (§5). Version 2.1: English translation of v2.0.
 
 ## 0. Purpose and central decisions
 
-The review seeks to answer a question by means of traceable evidence and inferences proportionate to that evidence. AI is a resource for searching, organizing, reading and analysis, not a scientific authority. This document governs the methodology; the [flow](literature_review_protocol_flow_v2_1.md) operationalizes the stages. The [statistical module](literature_review_audit_validation_v2_1.md) is necessary when there is delegation of exclusions or a quantitative performance claim.
+The review seeks to answer a question by means of traceable evidence and inferences proportionate to that evidence. AI is a resource for searching, organizing, reading and analysis, not a scientific authority. This document governs the methodology; the [flow](literature_review_protocol_flow_v2_2.md) operationalizes the stages. The [statistical module](literature_review_audit_validation_v2_1.md) is necessary when there is delegation of exclusions or a quantitative performance claim.
 
 Convention: (+) logical consequence, or supported by the cited source within its scope; (~) unvalidated operational proposal; (-) conjecture. The profiles, gates, thresholds and allocation rules are (~) design choices. No commercial performance figure is taken as a guarantee.
 
@@ -74,6 +74,8 @@ Record string, interface, date, filters, counts, exports, deduplication method, 
 
 Each important row links study and report ID, version, page/table/section, original datum, transformation, person responsible, checking status. Record not reported, not applicable, ambiguous or unavailable as distinct values; do not fill in by silent inference. Preserve estimates, denominators, units, direction of effect, time point and groups; examine multiple dependent effects/reports. Data that determine inclusion, effect, critical risk and conclusion require full human checking; if the method requires two independent humans, comply.
 
+**Verification state per claim (~).** For each claim that carries a conclusion, record how far its source was checked, separately from the claim's strength. States, in order: *identified* (source known, nothing read) · *abstract checked* · *full text located* (file or authorized copy exists, locators not yet checked) · *full text audited* (each cited number or statement compared with the source, with page/table locator, denominators for quantitative claims, scope of the check, verifier and date) · *second reading complete* (an independent person; a model reading does not count). A state is never advanced automatically or on another document's say-so. A label such as "primary source audited" or "P1" holds only while the record shows *full text audited* or better; otherwise it is a defect (integrity checks, flow F9 and C). Unknown values stay empty or `PENDING`; never infer them. A DOI identifies a publication, not an independent sample.
+
 | Object | Candidate instrument (check version, purpose and design) |
 |---|---|
 | Randomized trials of interventions | RoB 2 |
@@ -85,6 +87,8 @@ Each important row links study and report ID, version, page/table/section, origi
 | Confidence in qualitative findings | GRADE-CERQual, where applicable |
 
 These are not equivalent instruments nor a universal checklist. They are candidate references, not revalidated in this edition. Document justifications by domain and outcome, with excerpts; separate risk of bias from reporting quality and from certainty of the body of evidence. Do not score quality mechanically if the instrument does not authorize it. Indirect evidence, imprecision, inconsistency and publication bias can limit inference even with individually well-conducted studies.
+
+**Coding direction (~).** Every coded variable with a direction (blinding level, risk, dose, score polarity) has a codebook entry stating the direction and the source table or passage it was taken from. Recoding checks compare at least the extremes against the source. A mismatch between two project documents is a conflict to resolve.
 
 In psychology, examine definition, operationalization, measurement validity, invariance, sampling and causal alternatives. In philosophy, distinguish explicit statement, reconstruction and one's own argument; check passages and objections. In computing, distinguish computational model, theoretical guarantees and empirical performance; compare baselines and versions. Do not impose clinical appraisal on a conceptual thesis.
 
@@ -100,6 +104,12 @@ In psychology, examine definition, operationalization, measurement validity, inv
 | Review of reviews | Overlap and dependence, quality, differences in scope | Do not add up repeated samples |
 | Causal | Estimand, design, assumptions and confounding | Association is not enough |
 | Methodological | Equivalent comparison, validity and applicability | A better isolated metric does not imply general superiority |
+
+**Unit of analysis and dependence (~).** Keep five identities apart: source (report), claim, study, link between them, and *empirical unit* (the sample, cohort, session set or dataset that produced the numbers). Several rows, reports or DOIs can share one unit, and one report can contain several. Pooling, counting and "replication" use units, not rows or DOIs; a table of N rows that are not N independent units says so where it is cited. Record independence of units on a four-point scale: **I0** same person, session or data reused · **I1** different study, same cohort, team or programme, or strong dependence · **I2** different team or institution, shared paradigm, database or information chain · **I3** institutionally and informationally independent replication. The scale measures independence, not quality. Pool dependent units with a justified model (multilevel, robust variance, or one unit chosen by a prior rule), never as if independent.
+
+**Reproducing or re-analysing a published synthesis (~).** Label each figure *reproduced from supplied inputs* (the authors' data and code gave the number) or *re-derived from sources* (inputs re-extracted from the studies). Supplied inputs not re-derived are a stated limit, not a verification. Cite a reproduced estimate only if the script or calculation was executed in this project, with command, environment and output. A script that does not run as supplied is recorded with its defects and the fix applied. A sensitivity or subgroup result that could not be reproduced is marked as such, not omitted. A cited analysis file that is not present is a blocking defect.
+
+**Methods not specified here.** This document does not choose effect metrics, pooling models, heterogeneity measures or small-study checks; the protocol names and justifies them before data are seen.
 
 Execute the prospective plan; new analyses are exploratory or dated amendments. Assess missing data, high-risk studies, model choices and effects of late-retrieved records. Do not presume that absence of significance is equivalence. Do not invent missing values. Report statistical and substantive uncertainty separately. In syntheses without meta-analysis, state explicitly why not to pool and how the conclusion was reached.
 

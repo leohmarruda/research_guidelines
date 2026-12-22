@@ -1,8 +1,8 @@
 # Operational flow for AI-assisted review
 
-Version 2.1 · 16 December 2026 · Successor to v1.3; use together with the [strategy](literature_review_strategy_v2_1.md).
+Version 2.2 · 22 December 2026 · Successor to v1.3; use together with the [strategy](literature_review_strategy_v2_2.md).
 
-Version 2.1: English translation of v2.0; in the §3 task table, the A5 condition for title/abstract now reads "A5 only after gate A; its exclusions become final only after gate B" (v2.0: "A5 only after A and B").
+Version 2.2: F9, F10 and C require units, reproduction labels and integrity checks; §7 points to the model edit register. Version 2.1: English translation of v2.0; in the §3 task table, the A5 condition for title/abstract now reads "A5 only after gate A; its exclusions become final only after gate B" (v2.0: "A5 only after A and B").
 
 ## 1. Flow and documents
 
@@ -93,9 +93,9 @@ Group batches only with comparable definitions/configurations and a valid design
 
 ## 6. F9–F11 — synthesis and gate C
 
-F9: link multiple reports; complete critical extraction and appraisal by design and question; confront contradictory findings, risk of bias, gaps and studies not retrieved. F10: apply the scientific plan, examine sensitivity to errors/losses and analytic alternatives, generate reproducible tables and figures, check citations and reporting. Use PRISMA/PRISMA-S or a relevant extension where applicable; they are reporting references, not proof of rigour. Distinguish the flow of records, reports and studies. Report delegated exclusions, audit, assumptions, uncertainty, failures, amendments and effects on the synthesis.
+F9: link multiple reports, assign them to empirical units with independence (`evidence/units.csv`), run the integrity checks (organization §6); complete critical extraction and appraisal by design and question; confront contradictory findings, risk of bias, gaps and studies not retrieved. F10: apply the scientific plan, examine sensitivity to errors/losses and analytic alternatives, generate reproducible tables and figures, label reproduced figures (strategy §5), check citations and reporting. Each synthesis report states its coverage and the checks not performed. Use PRISMA/PRISMA-S or a relevant extension where applicable; they are reporting references, not proof of rigour. Distinguish the flow of records, reports and studies. Report delegated exclusions, audit, assumptions, uncertainty, failures, amendments and effects on the synthesis.
 
-**C — final check:** verify adherence to the protocol, deviations, units, claims, sources, analysis, certainty, privacy and venue requirements. Approve for the authors' decision, correct in the relevant phase or restrict conclusions/postpone disclosure. Do not declare coverage or validity that exceeds the evidence. Publication is a human decision.
+**C — final check:** verify adherence to the protocol, deviations, units, claims, sources, analysis, certainty, privacy and venue requirements; a clean `integrity_check.py` run is required, or each remaining code is explained and the affected conclusion restricted. Approve for the authors' decision, correct in the relevant phase or restrict conclusions/postpone disclosure. Do not declare coverage or validity that exceeds the evidence. Publication is a human decision.
 
 F11: when authorized, disclose the version and permitted materials; preserve revision and errata. Update scheduled by date/trigger; new records in F7 only if configuration and domain remain compatible. Change of model, prompt, population, documents, OCR or criterion → assess impact, F5/A and reprocess affected ones; change of question/method → M. Define the end of the living review and declare the last search.
 
@@ -114,6 +114,10 @@ Gate and decision / justification / person responsible / date:
 Affected batches and claims / cause / action / resumption condition:
 ```
 
+Where a model originates or changes extracted findings, appraisal judgments, syntheses or protocol decisions, record it in `MODEL_EDIT_REGISTER.md` per task or batch (not per record; screening decisions stay in `records/decisions.csv`), following `operations/model_edit_register_v1_1.md`.
+
 ## 8. Changes and limits
 
 v2.0 preserves F0–F11, A/B, human reference, finite audit, pilot search and revalidation from v1.3; it expands the scientific method, statistical modules, M/C, profiles, cost, ethics and synthesis. F9–F11 were redistributed. The audit examples move to the statistical module. The catalogues keep the provenance of v1. There was no real pilot and no authorization for a specific review; the gates are operational proposals.
+
+v2.2 adds per-claim verification states, empirical units and independence, reproduction labels, coding direction, stale-hash handling and the integrity check, from the `review_ESPIRITOS` programme. Not piloted; (~) operational proposals.

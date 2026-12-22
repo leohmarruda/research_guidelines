@@ -22,7 +22,7 @@ Local pre-edit copies under `archive/` are ignored by Git; the repository histor
 | `compsci/` | algorithmic research |
 | `philosophy/` | analytic philosophy |
 | `psychology/` | scientific psychology |
-| `systematic_review/` | AI-assisted literature review, with the audit calculator, its test and the source and tool catalogs |
+| `systematic_review/` | AI-assisted literature review, with the audit calculator, the integrity check, their tests and the source and tool catalogs |
 | `ARTICLE_REVIEW/` | manuscript review prompt |
 | `ARTICLE_EDITING/` | manuscript editing prompt |
 | `operations/` | model and agent choice, computation location, and the Codex addendum |
