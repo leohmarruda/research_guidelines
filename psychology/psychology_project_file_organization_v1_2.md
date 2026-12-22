@@ -1,8 +1,8 @@
 # Organizing a scientific psychology research project
 
-Version 1.1 · 16 December 2026
+Version 1.2 · 22 December 2026
 
-*Version 1.1: consistency corrections and updated cross-references.*
+*Version 1.2: adds paper file names and a default `.gitignore` block (last section). Version 1.1: consistency corrections.*
 
 This convention supports the [research strategy](psychology_research_strategy_v1_2.md). A collaborator should be able to identify the current research question, theory or claim, empirical support and limitations, methods, access authorization, next step, and the exact version reviewed. Use a small working tree and add records only when they serve a scientific, ethical or reproducibility purpose.
 
@@ -137,3 +137,18 @@ For public release, curate a separate release tree or repository with README, ex
 | Affected records | Revise abstract and theory note; label the example synthetic; update protocol to propose a discriminating design; do not represent the new protocol as executed |
 
 When a definition, dataset, design, model, result or inference changes, trace downstream dependencies until no material effect remains. Retain old review evidence only for unchanged scope and assumptions. Explain why a prior check remains relevant if that is unclear.
+
+## References and downloaded papers
+
+- Get papers with `SHARED/paper_downloader/paper_downloader.py`. Name every paper file `Surname_year_title-slug__id[__tag].ext`: first author ASCII-folded, four-digit year or `nd`, at most five title words, then the DOI (non-word characters as `_`), arXiv id or `nodoi`. Tags: `accepted`, `preprint`, `transcript`, `sup-<name>`. Details are in `SHARED/paper_downloader/README.md`; `rename_papers.py` proposes names for old folders.
+- Downloaded papers are not committed. In a git project, `.gitignore` carries this block by default, which keeps the text ledgers and the download records tracked:
+
+```text
+references/papers/*
+!references/papers/bibtex.bib
+!references/papers/report.csv
+!references/papers/rename_map.csv
+references/*.pdf
+references/*.docx
+references/*.txt
+```

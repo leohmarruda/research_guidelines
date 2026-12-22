@@ -1,8 +1,8 @@
 # Organizing an analytic philosophy research project
 
-Version 1.5 · 18 December 2026
+Version 1.6 · 22 December 2026
 
-*Version 1.5: version references updated; see the strategy for the substantive change.*
+*Version 1.6: adds paper file names and a default `.gitignore` block (last section). Version 1.5: version references updated.*
 
 This convention supports the [research strategy](philosophy_research_strategy_v1_5.md). A new collaborator should be able to locate the exact thesis, argument, source evidence, strongest unresolved objection, current priority, and any draft already circulated. Use existing project names and omit unused folders.
 
@@ -92,3 +92,18 @@ Use a short entry in the existing argument note for consequential changes. An ex
 | Affected work | Review the abstract and any application relying on P1. Carry over the case description. Reassess the inference and any novelty comparison for P2 |
 
 When a premise changes, follow its dependent claims until the change ceases to matter. Retain earlier review evidence only for steps that still have the same statement, assumptions, and interpretation. Record the reason if the boundary is debatable.
+
+## References and downloaded papers
+
+- Get papers with `SHARED/paper_downloader/paper_downloader.py`. Name every paper file `Surname_year_title-slug__id[__tag].ext`: first author ASCII-folded, four-digit year or `nd`, at most five title words, then the DOI (non-word characters as `_`), arXiv id or `nodoi`. Tags: `accepted`, `preprint`, `transcript`, `sup-<name>`. Details are in `SHARED/paper_downloader/README.md`; `rename_papers.py` proposes names for old folders.
+- Downloaded papers are not committed. In a git project, `.gitignore` carries this block by default, which keeps the text ledgers and the download records tracked:
+
+```text
+references/papers/*
+!references/papers/bibtex.bib
+!references/papers/report.csv
+!references/papers/rename_map.csv
+references/*.pdf
+references/*.docx
+references/*.txt
+```

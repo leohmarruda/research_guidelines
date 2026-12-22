@@ -363,5 +363,5 @@ The references below were located and relevant descriptions or sections checked 
 ## Companion documents
 
 - [Operating prompt](psychology_research_prompt_v1_2.md)
-- [Project file organization](psychology_project_file_organization_v1_1.md)
+- [Project file organization](psychology_project_file_organization_v1_2.md)
 - [Strategy evaluation](psychology_research_strategy_evaluation_v1_2.md)

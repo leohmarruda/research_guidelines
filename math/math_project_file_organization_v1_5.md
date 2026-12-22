@@ -1,6 +1,6 @@
-# Organizing a mathematical research project (v1.4)
+# Organizing a mathematical research project (v1.5)
 
-*v1.4, 2026-12-16. Aligns with strategy v1.12; adds a size limit for `ROADMAP.md` and `STATUS.md` (§2) and a rule for projects whose plan lives in other files (§2). Earlier section numbers are unchanged.*
+*v1.5, 2026-12-22. Adds a rule for paper file names and a default `.gitignore` block (last section). v1.4, 2026-12-16: Aligns with strategy v1.12; adds a size limit for `ROADMAP.md` and `STATUS.md` (§2) and a rule for projects whose plan lives in other files (§2). Earlier section numbers are unchanged.*
 
 This is a reusable convention for projects that combine mathematical writing, exploratory notes, computation, external sources, and review. Adapt the directory names to the size of the project. The governing rule is that a new collaborator should be able to find the current claim, its proof, its evidence, its open gaps, and earlier versions without guessing which file is authoritative.
 
@@ -143,3 +143,18 @@ public_repos/<repo-name>/
 - **Public means public.** Before the first push and before each release, check for private notes, credentials, local paths, and material whose licence forbids redistribution. Cite external sources from `references/`; do not copy them in.
 - **Nesting.** If the working project is itself a Git repository, exclude `public_repos/` in its `.gitignore` (or use a submodule) so the two histories stay separate.
 - **Not a deliverable.** `deliverables/` keeps frozen packets sent to particular readers; `public_repos/` holds the live public version.
+
+## References and downloaded papers
+
+- Get papers with `SHARED/paper_downloader/paper_downloader.py`. Name every paper file `Surname_year_title-slug__id[__tag].ext`: first author ASCII-folded, four-digit year or `nd`, at most five title words, then the DOI (non-word characters as `_`), arXiv id or `nodoi`. Tags: `accepted`, `preprint`, `transcript`, `sup-<name>`. Details are in `SHARED/paper_downloader/README.md`; `rename_papers.py` proposes names for old folders.
+- Downloaded papers are not committed. In a git project, `.gitignore` carries this block by default, which keeps the text ledgers and the download records tracked:
+
+```text
+references/papers/*
+!references/papers/bibtex.bib
+!references/papers/report.csv
+!references/papers/rename_map.csv
+references/*.pdf
+references/*.docx
+references/*.txt
+```

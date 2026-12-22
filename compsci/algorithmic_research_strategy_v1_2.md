@@ -1,6 +1,6 @@
 # A general strategy for algorithmic research
 
-*Version 1.2, 2026-12-18. Adapted from Mathematical Research Strategy v1.10 (2026-12-13). Companion documents: `algorithmic_research_prompt_v1_2.md`, `algorithmic_project_file_organization_v1_2.md` and the optional `algorithmic_research_strategy_evaluation_v1_2.md`.*
+*Version 1.2, 2026-12-18. Adapted from Mathematical Research Strategy v1.10 (2026-12-13). Companion documents: `algorithmic_research_prompt_v1_2.md`, `algorithmic_project_file_organization_v1_3.md` and the optional `algorithmic_research_strategy_evaluation_v1_2.md`.*
 
 *Version 1.2: adds a conditional human-rating validity check to benchmarking (§6.4).*
 

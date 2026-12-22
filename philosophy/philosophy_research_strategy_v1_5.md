@@ -304,5 +304,5 @@ Reviewer or tool / date:
 ## 12. Companion documents
 
 - [Operating prompt](philosophy_research_prompt_v1_5.md)
-- [Project file organization](philosophy_project_file_organization_v1_5.md)
+- [Project file organization](philosophy_project_file_organization_v1_6.md)
 - [Evaluation protocol](philosophy_research_strategy_evaluation_v1_5.md)

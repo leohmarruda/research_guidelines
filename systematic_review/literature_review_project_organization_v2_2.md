@@ -79,3 +79,18 @@ At the start, check STATUS, ROADMAP, protocol and decisions. Update only changes
 | `DIRECTION_UNSTATED` | an extraction row marked `coded` has no codebook entry with direction and source |
 
 Unknown values never fill a blank.
+
+## References and downloaded papers
+
+- Get papers with `SHARED/paper_downloader/paper_downloader.py`. Name every paper file `Surname_year_title-slug__id[__tag].ext`: first author ASCII-folded, four-digit year or `nd`, at most five title words, then the DOI (non-word characters as `_`), arXiv id or `nodoi`. Tags: `accepted`, `preprint`, `transcript`, `sup-<name>`. Details are in `SHARED/paper_downloader/README.md`; `rename_papers.py` proposes names for old folders.
+- Downloaded papers are not committed. In a git project, `.gitignore` carries this block by default, which keeps the text ledgers and the download records tracked:
+
+```text
+references/papers/*
+!references/papers/bibtex.bib
+!references/papers/report.csv
+!references/papers/rename_map.csv
+references/*.pdf
+references/*.docx
+references/*.txt
+```

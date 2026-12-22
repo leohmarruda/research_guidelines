@@ -1,6 +1,6 @@
 # Organizing an algorithmic research project
 
-*v1.2, 2026-12-18. Adapted from Mathematical Project File Organization v1.3; aligns with Algorithmic Research Strategy v1.2. STRATEGY references refer to that strategy. Version references updated; see the strategy for the substantive change.*
+*v1.3, 2026-12-22. Adds paper file names and a default `.gitignore` block (last section). v1.2, 2026-12-18: Adapted from Mathematical Project File Organization v1.3; aligns with Algorithmic Research Strategy v1.2. STRATEGY references refer to that strategy. Version references updated; see the strategy for the substantive change.*
 
 The governing rule: a new collaborator should find the exact current task, candidate, guarantees, implementation, evidence, open gaps and historical versions without guessing which copy is authoritative. Use a small layout for small projects; this is a research convention, not a mandatory software architecture.
 
@@ -155,3 +155,18 @@ CITATION.cff            # Citation metadata where useful
 ```
 
 State exact version, evidence scope, AI involvement, known gaps and missing components. Do not claim full reproducibility if inputs or dependencies are unavailable. Review licenses, privacy, local paths, credentials and author/venue constraints before push. Choose licenses with author; don't silently license third-party content. Archived/tagged releases immutable; correct via new version and errata. Maintain one editable publication copy of status/claims/verification/novelty/audits and link from private STATUS; record source provenance of copied code and data, do not edit both independently. Exclude nested public repos from outer Git or use a submodule. `deliverables/` remains frozen reviewer material, not the live public source.
+
+## References and downloaded papers
+
+- Get papers with `SHARED/paper_downloader/paper_downloader.py`. Name every paper file `Surname_year_title-slug__id[__tag].ext`: first author ASCII-folded, four-digit year or `nd`, at most five title words, then the DOI (non-word characters as `_`), arXiv id or `nodoi`. Tags: `accepted`, `preprint`, `transcript`, `sup-<name>`. Details are in `SHARED/paper_downloader/README.md`; `rename_papers.py` proposes names for old folders.
+- Downloaded papers are not committed. In a git project, `.gitignore` carries this block by default, which keeps the text ledgers and the download records tracked:
+
+```text
+references/papers/*
+!references/papers/bibtex.bib
+!references/papers/report.csv
+!references/papers/rename_map.csv
+references/*.pdf
+references/*.docx
+references/*.txt
+```
