@@ -26,6 +26,7 @@ Local pre-edit copies under `archive/` are ignored by Git; the repository histor
 | `ARTICLE_REVIEW/` | manuscript review prompt |
 | `ARTICLE_EDITING/` | manuscript editing prompt |
 | `operations/` | model and agent choice, computation location, and the Codex addendum |
+| `skills/` | copies of Claude Code skills; to install one, copy its folder to `~/.claude/skills/` |
 
 A research area usually has a **prompt** (working rules, always loaded), a **strategy** (research decisions), a **file organization** document (where records live) and an optional **evaluation** document (for testing the policy itself). Precedence: strategy, then prompt, then file organization. `systematic_review/` adds a protocol flow and an audit validation module.
 
