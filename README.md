@@ -25,7 +25,7 @@ Local pre-edit copies under `archive/` are ignored by Git; the repository histor
 | `systematic_review/` | AI-assisted literature review, with the audit calculator, the integrity check, their tests and the source and tool catalogs |
 | `ARTICLE_REVIEW/` | manuscript review prompt |
 | `ARTICLE_EDITING/` | manuscript editing prompt |
-| `operations/` | model and agent choice, computation location, and the Codex addendum |
+| `operations/` | model and agent choice, computation location, the Codex addendum and the video format |
 | `skills/` | copies of Claude Code skills; to install one, copy its folder to `~/.claude/skills/` |
 
 A research area usually has a **prompt** (working rules, always loaded), a **strategy** (research decisions), a **file organization** document (where records live) and an optional **evaluation** document (for testing the policy itself). Precedence: strategy, then prompt, then file organization. `systematic_review/` adds a protocol flow and an audit validation module.
@@ -52,6 +52,8 @@ For Codex, the root `AGENTS.md` points to the same project instructions and to `
 | `pdf_text/` | PDF to text |
 | `tex_shared/` | LaTeX build script and preamble |
 | `lean_shared/` | Lean packages, linked into the Lean projects by directory junctions |
+| `manim/` | Manim animations |
+| `tts/` | local text to speech (Kokoro) |
 | `overnight/` | queue of unattended tasks and its runner |
 
 Each has its own README. Projects depend on these paths, so search for a name across `AI_research/` before renaming or moving it.
