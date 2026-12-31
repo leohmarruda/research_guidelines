@@ -1,6 +1,6 @@
 # Operational flow for AI-assisted review
 
-Version 2.2 · 22 December 2026 · Successor to v1.3; use together with the [strategy](literature_review_strategy_v2_2.md).
+Version 2.2 · 22 December 2026 · Successor to v1.3; use together with the [strategy](literature_review_strategy_v2_3.md).
 
 Version 2.2: F9, F10 and C require units, reproduction labels and integrity checks; §7 points to the model edit register. Version 2.1: English translation of v2.0; in the §3 task table, the A5 condition for title/abstract now reads "A5 only after gate A; its exclusions become final only after gate B" (v2.0: "A5 only after A and B").
 

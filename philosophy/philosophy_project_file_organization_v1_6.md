@@ -4,7 +4,7 @@ Version 1.6 · 22 December 2026
 
 *Version 1.6: adds paper file names and a default `.gitignore` block (last section). Version 1.5: version references updated.*
 
-This convention supports the [research strategy](philosophy_research_strategy_v1_5.md). A new collaborator should be able to locate the exact thesis, argument, source evidence, strongest unresolved objection, current priority, and any draft already circulated. Use existing project names and omit unused folders.
+This convention supports the [research strategy](philosophy_research_strategy_v1_6.md). A new collaborator should be able to locate the exact thesis, argument, source evidence, strongest unresolved objection, current priority, and any draft already circulated. Use existing project names and omit unused folders.
 
 ## 1. Choose one home for each record
 

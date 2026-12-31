@@ -11,7 +11,7 @@ Research policies for the projects in `AI_research/`. This folder is their only 
       ARCHIVE/           closed work
       <project>/         math_*, phil_*, comp_*, review_*; each with its own CLAUDE.md
 
-`CLAUDE.md` and `SHARED/` are outside this repository, so a clone of it does not include them.
+`CLAUDE.md` and `SHARED/` are outside this repository, so a clone of it does not include them. A separate private repository at the `AI_research/` root versions them.
 Local pre-edit copies under `archive/` are ignored by Git; the repository history retains the old guideline versions.
 
 ## Contents
@@ -47,6 +47,7 @@ For Codex, the root `AGENTS.md` points to the same project instructions and to `
 
 | Folder | What it is |
 | --- | --- |
+| `cross-review/` | isolated model review or editorial plan of a handoff and materials |
 | `local_llm/` | small local chat model |
 | `paper_downloader/` | open-access papers by DOI, arXiv id or search |
 | `pdf_text/` | PDF to text |

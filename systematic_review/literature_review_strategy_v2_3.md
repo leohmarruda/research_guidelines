@@ -1,7 +1,8 @@
 # AI-assisted literature review strategy
 
-Version 2.2 · 22 December 2026 · Methodological proposal, not a validated guideline
+Version 2.3 · 31 December 2026 · Methodological proposal, not a validated guideline
 
+Version 2.3: manuscript review and edit plan run through `SHARED/cross-review` (§7).
 Version 2.2: per-claim verification state, coding direction (§4); empirical units, independence and reproduction labels (§5). Version 2.1: English translation of v2.0.
 
 ## 0. Purpose and central decisions
@@ -122,6 +123,8 @@ Private autonomy: read, structure, write code, execute permitted analyses and up
 ## 7. Reporting and integrity
 
 Check existence, metadata, version, corrections/retractions where relevant, attribution, data and support of central citations directly in the texts. An abstract supports only what it states explicitly. AI-generated references are leads until checked. Identify each use of AI that made or suggested judgements, configuration, supervision, validation, audit, failures, deviations, costs and limits. Review by a model is not equivalent to independent human review. Identify status (exploratory, evidence located, checked, provisional synthesis, human review, published/corrected) without mixing it with novelty.
+
+Before a manuscript leaves private status, run the review and then the edit plan (`--editorial`) with `SHARED/cross-review`; see the root `CLAUDE.md`, "Isolated reviews and editorial plans". A model review is neither a second screener nor human review, and does not replace the protocol's audits. Send full texts or records only where licences and the protocol allow it.
 
 ## 8. Reference frameworks and limits of this version
 

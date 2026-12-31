@@ -1,6 +1,6 @@
 # Evaluating the mathematical research strategy
 
-*Companion to `math_research_strategy_v1_12.md` (the core strategy). Version 1.12, 2026-12-16. Optional: this file is needed only to evaluate or tune the strategy itself, not to do mathematics. Section numbers match the core file; references such as §7.5, §8.3 or §9.3 point to the core file, and §10.3 to §10.4, §11.5, §11.6, §12 and Appendix A are here.*
+*Companion to `math_research_strategy_v1_13.md` (the core strategy). Version 1.12, 2026-12-16. Optional: this file is needed only to evaluate or tune the strategy itself, not to do mathematics. Section numbers match the core file; references such as §7.5, §8.3 or §9.3 point to the core file, and §10.3 to §10.4, §11.5, §11.6, §12 and Appendix A are here.*
 
 *Version 1.12: version-history rows added; policy version in the pre-registration block is now a placeholder.*
 
@@ -143,6 +143,7 @@ The basis of the main rules, and what would count against each in the pilot. Rul
 
 | Version | Main changes |
 | --- | --- |
+| v1.13 (2026-12-31) | §8.5: audit rounds, the manuscript review and the edit plan run through `SHARED/cross-review` (root `CLAUDE.md`). |
 | v1.12 (2026-12-16) | §8.5: "substantive change" defined; model family counted relative to the drafter; relation to the manuscript review stated; transition for older Lean pilots. §8.6: public repository needs the stable review first; outreach drafts held until a trigger. Use prompt v1.9, file convention v1.4 and compute policy v1.2. |
 | v1.11 (2026-12-16) | Consistency corrections and updated cross-references. |
 | v1.10 (2026-12-13) | Limited Lean to final manuscript review or key results (§8.5). Clarified evidence and autonomous decisions. Added pilot marker F16. Use prompt v1.7, file convention v1.3 and evaluation v1.10. |

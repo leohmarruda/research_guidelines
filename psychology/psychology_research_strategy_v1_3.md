@@ -1,6 +1,8 @@
 # A strategy for scientific psychology research
 
-Version 1.2 · 16 December 2026
+Version 1.3 · 31 December 2026
+
+*Version 1.3: fresh-model reviews, the manuscript review and the edit plan run through `SHARED/cross-review` (§10).*
 
 *Version 1.2: verdict wording (§5.3), the author's ratings of AI outputs (§9), and how this review sequence relates to the manuscript review and to model families (§10).*
 
@@ -271,6 +273,8 @@ No single verification ladder proves empirical truth. Audit the dimensions that 
 Choose reviews by uncertainty: theory specialist, psychometrician, statistician/causal methodologist, qualitative expert, clinical or ethics expert as appropriate. Ask for one specific review question and supply the exact evidence without persuasive framing. A fresh model family may reveal blind spots; record which material and previous verdicts it saw. Count families relative to the drafter (compute policy §2): a Claude review of Claude-drafted work is same-family. Independent human review means a human actually performed the named check. Preserve scope of audits and mark stale after material changes. Classify objections as answered, accepted with revision, open or outside scope; acknowledge substantive unresolved objections in the work.
 
 **Relation to the manuscript review.** For a manuscript meant to leave private status, the root `CLAUDE.md` order applies: do steps (1)–(4) above, then review with `ARTICLE_REVIEW/review_prompt_v2_3.txt`, repair until stable, then edit. That review is not one of these audits and replaces none. "Stable" (root `CLAUDE.md`) is the readiness test for the text; a project's own count of clean rounds must say which audit it counts and may not stand in for it. A repair that changes a claim, result or method reopens the affected audits.
+
+**Running them.** Run a fresh-model review of the sequence above, the manuscript review and the edit plan (`--editorial`) with `SHARED/cross-review`; see the root `CLAUDE.md`, "Isolated reviews and editorial plans". Participant data goes in a packet only if the approved protocol and consent allow sending it to that provider.
 
 For external release, prepare a scoped novelty comparison and exact-version audit, verify permissions and venue policies, distinguish proposed, observed and confirmed claims, and obtain author authorization. Request specialist review when the question matters, the packet is ready and the reviewer is suited to it. A preprint is not peer review. Correct errors transparently in new versions; preserve old circulated artifacts subject to privacy/withdrawal obligations.
 

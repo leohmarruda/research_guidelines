@@ -4,7 +4,7 @@ Version 1.2 · 16 December 2026
 
 *Version 1.2: version references updated; see the strategy for the changes.*
 
-This optional companion evaluates the [strategy](psychology_research_strategy_v1_2.md) as a research workflow. (~) It is an unsourced policy design, not a validated intervention. A small pilot can reveal ambiguity, costs and missed safeguards; it cannot establish causal superiority over a simpler workflow or that a theory is empirically true. Evaluating the policy does not exempt the evaluator from applicable research ethics or data requirements. The operating strategy does not depend on completing a pilot.
+This optional companion evaluates the [strategy](psychology_research_strategy_v1_3.md) as a research workflow. (~) It is an unsourced policy design, not a validated intervention. A small pilot can reveal ambiguity, costs and missed safeguards; it cannot establish causal superiority over a simpler workflow or that a theory is empirically true. Evaluating the policy does not exempt the evaluator from applicable research ethics or data requirements. The operating strategy does not depend on completing a pilot.
 
 ## 1. Evaluation questions
 

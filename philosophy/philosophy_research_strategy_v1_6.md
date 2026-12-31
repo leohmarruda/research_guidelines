@@ -1,6 +1,8 @@
 # A strategy for analytic philosophy research
 
-Version 1.5 · 18 December 2026
+Version 1.6 · 31 December 2026
+
+*Version 1.6: audit rounds, the manuscript review and the edit plan run through `SHARED/cross-review` (§§8, 9.2).*
 
 *Version 1.5: routes algorithm experiments and studies with human participants to the applicable research-area methods and ethics rules (§3).*
 
@@ -83,7 +85,7 @@ Reserve room for unstructured reading when the question itself is immature. At t
 
 For defeasible reasoning, state what would defeat the inference. For cases, distinguish a stipulated feature, a claimed possibility, and a judgment about a case. A logically inconsistent scenario fails a possibility test. A disputed judgment can still identify the premise on which disagreement turns. Distinguish an argument showing that a conclusion follows from an account of why its premises should be accepted.
 
-A study run inside a philosophy project follows the methods and approvals appropriate to its design. Algorithm and model experiments follow the [algorithmic strategy](../compsci/algorithmic_research_strategy_v1_2.md) for their protocol and prospective decisions. Studies with human participants, human ratings or psychological constructs also follow the [psychology strategy](../psychology/psychology_research_strategy_v1_2.md) §§4, 6 and 9 for measurement, design, ethics and data governance; an approved project protocol does not waive applicable ethics requirements. All computations follow the compute policy §§4–5 for where they run and what resources need approval. A philosophical conclusion that uses a study states its result, limits and inferential bridge as explicit empirical premises (see empirically informed analysis).
+A study run inside a philosophy project follows the methods and approvals appropriate to its design. Algorithm and model experiments follow the [algorithmic strategy](../compsci/algorithmic_research_strategy_v1_3.md) for their protocol and prospective decisions. Studies with human participants, human ratings or psychological constructs also follow the [psychology strategy](../psychology/psychology_research_strategy_v1_3.md) §§4, 6 and 9 for measurement, design, ethics and data governance; an approved project protocol does not waive applicable ethics requirements. All computations follow the compute policy §§4–5 for where they run and what resources need approval. A philosophical conclusion that uses a study states its result, limits and inferential bridge as explicit empirical premises (see empirically informed analysis).
 
 For theory building, record the phenomena, baseline, proposed account, substantive payoff, strongest rival, and revision trigger. Use scope, coherence, explanatory gain, and costs appropriate to the project. For exploration, define a search or comparison that can reveal structure even when the result is unknown. Record selected or generated cases as such.
 
@@ -220,6 +222,8 @@ A citation, locator, or quotation supplied from memory, by a model or by a perso
 
 **Relation to the manuscript review.** For a manuscript meant to leave private status, the root `CLAUDE.md` order applies: do steps 1–4, then review with `ARTICLE_REVIEW/review_prompt_v2_3.txt`, repair until stable, then edit. That review is not the adversarial audit in step 3 and replaces none of these steps. A repair that changes a claim, premise or argument reopens the affected audits and review. Count model families relative to the drafter (compute policy §2): a Claude review of Claude-drafted work is same-family.
 
+**Running them.** Run the adversarial audit in step 3, when an isolated or second-family reader is wanted, and the manuscript review with `SHARED/cross-review`; see the root `CLAUDE.md`, "Isolated reviews and editorial plans".
+
 Request specialist review for a specific question when the contribution matters to that audience and the packet is ready. An informal private discussion, a public draft, and a submission serve different purposes. Choose the appropriate channel and describe the actual review evidence. For material changes, reassess affected audits and preserve superseded versions when they were circulated.
 
 ### 8.1 When to seek another review
@@ -258,6 +262,8 @@ Permission to perform a task by some available means does not entail discretion 
 ### 9.2 Final editorial pass
 
 Read the opening and conclusion together. Can a reader state the question, the strongest supported answer, and its qualifications in the same terms? Check one paragraph at a time for the claim it advances, the reason offered, and whose view it expresses. Replace claims of obviousness with the missing inference. Explain a symbol in ordinary language before relying on it. Remove research logs, ratings, and internal status labels from publishable prose while preserving material qualifications in sentences. Check every quotation and disputed attribution against its locator. Match each cited work to the bibliography and identify any further reading separately.
+
+This pass is the author's own check. For a manuscript meant to leave private status, once the review is stable, get the edit plan with `cross-review --editorial`.
 
 ## 10. Preserve useful results
 

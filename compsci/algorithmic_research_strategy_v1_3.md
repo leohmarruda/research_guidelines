@@ -1,6 +1,8 @@
 # A general strategy for algorithmic research
 
-*Version 1.2, 2026-12-18. Adapted from Mathematical Research Strategy v1.10 (2026-12-13). Companion documents: `algorithmic_research_prompt_v1_2.md`, `algorithmic_project_file_organization_v1_3.md` and the optional `algorithmic_research_strategy_evaluation_v1_2.md`.*
+*Version 1.3, 2026-12-31. Adapted from Mathematical Research Strategy v1.10 (2026-12-13). Companion documents: `algorithmic_research_prompt_v1_2.md`, `algorithmic_project_file_organization_v1_3.md` and the optional `algorithmic_research_strategy_evaluation_v1_2.md`.*
+
+*Version 1.3: audit rounds, the manuscript review and the edit plan run through `SHARED/cross-review` (§11.8).*
 
 *Version 1.2: adds a conditional human-rating validity check to benchmarking (§6.4).*
 
@@ -507,6 +509,8 @@ Constraints and cap; expected artifact; files/commands; permitted data:
 Return status-labeled claims, named gaps, actual executions and limits.
 Audit log: stop rule, family/role, artifact hashes, round, finding, disposition, open risks.
 ```
+
+Run audit rounds that count toward the stop rule with `SHARED/cross-review`, using the handoff above and a zip of the exact artifacts; see the root `CLAUDE.md`, "Isolated reviews and editorial plans". A manuscript meant to leave private status follows the root order: review until stable, then the edit plan (`--editorial`).
 
 ### 11.9 Novelty and comparison report
 
